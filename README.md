@@ -1,28 +1,13 @@
-# Mohd Koshani — Cybersecurity Portfolio
+# Cybersecurity and Cloud Engineering Portfolio
 
-Responsive personal portfolio highlighting IT operations, networking, cybersecurity education, certifications, selected coursework, and career interests.
+A responsive static website. No dependencies or build tools required.
 
-## Certifications
-- CompTIA Security+
-- Cisco CCNA
-- CompTIA Linux+
+## Publish on GitHub Pages
+1. Confirm your exact GitHub username.
+2. Create a public repository named `USERNAME.github.io`, replacing USERNAME with your actual username.
+3. Upload `index.html` and this README to the root of the repository and commit.
+4. Go to Settings > Pages > Build and deployment. Select Deploy from a branch, main, / (root), and Save.
+5. Visit https://USERNAME.github.io after deployment.
 
-## Run locally
-Open `index.html` in a browser. No build tools are required.
-
-## Personalize before publishing
-1. Edit `config.js` with your real email, LinkedIn URL, and GitHub username.
-2. Confirm every role, date, skill, and project is accurate.
-3. Add only project artifacts and screenshots you personally created and may share.
-4. Never publish employer-confidential information, internal hostnames, IP addresses, diagrams, tickets, customer details, or proprietary procedures.
-5. Add a resume only if you want it publicly accessible.
-
-## GitHub Pages
-1. Create a GitHub repository named `YOUR-USERNAME.github.io`.
-2. Upload all files and folders in this project to the repository root.
-3. Open repository **Settings → Pages**.
-4. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
-5. Wait for the published URL to appear in the Pages settings.
-
-## Accuracy note
-Project notes are starter descriptions based on coursework and planned practice. Add actual steps, results, tools, and evidence before presenting a lab as completed. Distinguish academic exercises from professional experience.
+## Before publishing
+Verify the display name, GitHub and LinkedIn URLs, job dates, degree name and project descriptions. The site does not claim unverified certifications or project results. Add actual project repository links and sanitized evidence after reviewing them. A resume link has intentionally been omitted until an approved public resume is supplied. No internal employer information or personal email is published.
